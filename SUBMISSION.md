@@ -1,8 +1,6 @@
-# ReconProof — Galuxium submission payload
+# ReconProof project overview
 
-Status: submitted to Galuxium Nexus V2 on 19 October 2026 at approximately 11:43 HKT. Devpost displayed "Project submitted!" and "Submitted to Galuxium Nexus V2". Entry 1244894-reconproof; public page https://devpost.com/software/reconproof . The private Worker preview remains private.
-
-Solo entrant: Vivaan Kandhari.
+Project maintainer: Vivaan Kandhari.
 
 Tagline: Exact payment allocation with ambiguity witnesses and checkable certificates.
 
@@ -38,16 +36,4 @@ Proposed free bounded sandbox, then subscriptions based on batch volume, saved o
 
 The current sandbox caps input at 30 payments and 30 invoices and uses explicit exact identity matching. There is no bank connection, automatic ledger posting, FX, refund handling, fraud detection, distributed rate limiter or user-organization system. A production service would need stronger isolation, quotas, retention controls and accounting integration. Future work includes reviewer-approved candidate rules and persisted review decisions, with evaluation on independently obtained authorized data.
 
-Implementation and materials were AI-assisted. The entrant is the sole registered participant and should review and understand the code. No team member or real-world validation is invented.
 
-## Submission verification
-
-- [x] Public app and source links saved and visible on the submitted project page.
-- [x] New Unlisted UI demo saved as the embedded video; actual playback checked and paused at 22 seconds.
-- [x] Actual application screenshot saved in the image gallery with a fictional-example caption.
-- [x] Additional info confirmed Current File: ReconProof-Galuxium-UI-complete.zip, containing source/tests/docs/screenshot/transcript/UI video.
-- [x] Sole registered entrant confirmed as Vivaan Kandhari.
-- [x] User explicitly confirmed final Official Rules and Devpost Terms agreement; checked and submitted.
-- [x] Actual Devpost confirmation observed: Project submitted! and Submitted to Galuxium Nexus V2.
-
-This confirms submission and the listed required materials, not judging acceptance, production readiness or a prize. Edits remain possible until 31 October 2026 19:30 HKT.

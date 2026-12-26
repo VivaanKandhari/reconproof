@@ -1,6 +1,6 @@
 # ReconProof
 
-Exact-money partial reconciliation, equal-optimum ambiguity witnesses, and independent maximum-flow/minimum-cost certificate verification. Built after solo Galuxium registration on 18 October 2026. Submitted to Galuxium Nexus V2 on 19 October 2026; Devpost displayed "Project submitted!". Sole entrant: Vivaan Kandhari.
+Exact-money partial reconciliation, equal-optimum ambiguity witnesses, and independent maximum-flow/minimum-cost certificate verification.
 
 Video: https://youtu.be/29TzWDxyqrY (Unlisted; YouTube displays 2:17). It combines real public browser UI captures with executed Worker API responses. These are annotated captures, not a continuous screen recording. Embedded playback was checked on the submitted Devpost page.
 
@@ -54,4 +54,4 @@ A certified optimum is not evidence that a payment truly belongs to an invoice, 
 
 For bookkeepers reviewing ambiguous small-business batches: expose equally valid allocations and make the mathematical result checkable. Proposed monetization is a free bounded sandbox followed by paid batch volume, saved organization workspaces and accounting exports. Billing, organizations, integrations, paid plans and revenue are not implemented or claimed. No user study, commercial validation or new optimization algorithm is claimed.
 
-Background: https://cp-algorithms.com/graph/min_cost_flow.html and https://developers.google.com/optimization/flow/mincostflow . Established flow, cut and potential techniques are implemented directly; no external solver source was copied. Implementation and materials were prepared with AI assistance for the solo entrant to review and understand.
+Background: https://cp-algorithms.com/graph/min_cost_flow.html and https://developers.google.com/optimization/flow/mincostflow . Established flow, cut and potential techniques are implemented directly; no external solver source was copied.
